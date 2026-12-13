@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draye Redfern</title>
+<style>
+:root{--ink:#0a0a0a;--paper:#ffffff;--soft:#f3f2ef;--muted:#8a8a8a;--line:rgba(255,255,255,.12);--blue:#3d5cff;--violet:#7b4dff;--cool:#c9d6ff;--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;--display:"Antonio","Oswald","Arial Narrow",Impact,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#121212;--soft:#1a1a1a;--cool:#26304f}}
+:root[data-theme="dark"]{--paper:#121212;--soft:#1a1a1a;--cool:#26304f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1500px,calc(100% - 32px));margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 32px;border-radius:24px;background:#fff;color:#000;font-weight:500;font-size:16px;transition:transform .3s,box-shadow .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(61,92,255,.35)}
+.btn.dark{background:#000;color:#fff}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+h1,h2,h3{font-weight:500;letter-spacing:-.04em;line-height:.95}
+.h2{font-size:clamp(36px,5vw,64px)}
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b1f3a,#3d5cff 55%,#7b4dff)}
+.ph::after{content:attr(data-label);position:absolute;left:16px;bottom:14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.reveal{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(4%,-3%) scale(1.08)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.4)}50%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(0,0,0,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)">
+  <nav style="width:min(1500px,calc(100% - 32px));margin:0 auto;height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="#top" style="font-size:15px;letter-spacing:.42em;font-weight:600">DRAYE&nbsp;REDFERN</a>
+    <div class="navlinks" style="display:flex;gap:40px;font-size:15px;font-weight:500">
+      <a href="#about">About</a><a href="#programs">Services&nbsp;▾</a><a href="#programs">Programs</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn" href="#contact" style="height:44px;padding:0 26px;font-size:15px">Schedule Now</a>
+  </nav>
+</header>
+
+<section id="top" style="padding:28px 0 30px">
+  <div style="width:min(1500px,calc(100% - 32px));margin:0 auto;position:relative;border-radius:20px;overflow:hidden;min-height:min(800px,88vh);display:flex;align-items:flex-end;background:#0b0f3d url(assets/hero.jpg) center top/cover no-repeat">
+    <div style="position:absolute;inset:-20%;background:radial-gradient(40% 40% at 20% 40%,rgba(123,77,255,.35),transparent 70%),radial-gradient(35% 35% at 85% 70%,rgba(0,190,255,.2),transparent 70%);mix-blend-mode:screen;animation:drift 14s ease-in-out infinite"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.55))"></div>
+    <div class="hero-row" style="position:relative;width:100%;padding:clamp(24px,5vw,71px);display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap">
+      <div style="animation:rise 1s cubic-bezier(.2,.7,.2,1) both">
+        <h1 style="font-size:clamp(48px,7vw,96px);max-width:12ch;margin-bottom:34px">Scale at the speed of tomorrow.</h1>
+        <a class="btn" href="#contact">Work with Draye →</a>
+      </div>
+      <a href="#events" style="position:relative;width:min(408px,100%);height:221px;border-radius:12px;overflow:hidden;background:#0e1433 url(assets/event.jpg) center/cover no-repeat;display:block;border:1px solid rgba(255,255,255,.15);animation:rise 1s .25s cubic-bezier(.2,.7,.2,1) both">
+        <div style="position:absolute;left:24px;bottom:22px;line-height:1">
+          <div style="font-size:11px;letter-spacing:.08em;opacity:.8">DRAYE REDFERN</div>
+          <div style="font-family:var(--display);font-weight:700;font-size:34px;margin-top:6px">LEADERSHIP</div>
+          <div style="font-family:var(--display);font-weight:600;font-size:30px;opacity:.85">EVENT</div>
+        </div>
+        <span class="btn ghost" style="position:absolute;right:22px;bottom:22px;height:52px;animation:pulse 2.4s infinite">▶&nbsp;Watch</span>
+      </a>
+    </div>
+  </div>
+</section>
+<style>
+.works{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,306px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-width:none}
+.works::-webkit-scrollbar{display:none}
+.work{scroll-snap-align:start;height:454px;border-radius:14px;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;transition:transform .4s}
+.work:hover{transform:translateY(-8px)}
+.work h3{font-size:22px;letter-spacing:-.02em;line-height:1.1}
+.work p{font-size:13px;opacity:.75;margin-top:8px}
+.circle{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;background:transparent;color:#fff;cursor:pointer;transition:background .3s}
+.circle:hover{background:#fff;color:#000}
+</style>
+<section id="about" style="padding:90px 0 110px">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:38px;gap:16px">
+      <div style="display:flex;align-items:baseline;gap:22px;flex-wrap:wrap"><h2 style="font-size:28px;letter-spacing:-.02em">Follow my works</h2><a href="#" style="color:var(--muted);font-size:17px">Explore more ›</a></div>
+      <div style="display:flex;gap:8px"><button class="circle" aria-label="Previous" onclick="document.getElementById('works').scrollBy({left:-330,behavior:'smooth'})">‹</button><button class="circle" aria-label="Next" onclick="document.getElementById('works').scrollBy({left:330,behavior:'smooth'})">›</button></div>
+    </div>
+    <div class="works" id="works">
+      <article class="work ph" style="background:linear-gradient(160deg,#20263f,#3d5cff)"><span style="font-size:12px;opacity:.7">Keynote</span><h3>Scaling with AI in 2027</h3><p>Draft: swap for a real project</p></article>
+      <article class="work ph" style="background:linear-gradient(160deg,#2a1f3f,#7b4dff)"><span style="font-size:12px;opacity:.7">Case study</span><h3>From 7 to 8 figures in 18 months</h3><p>Draft: swap for a real project</p></article>
+      <article class="work ph" style="background:linear-gradient(160deg,#122a35,#0aa3c2)"><span style="font-size:12px;opacity:.7">Podcast</span><h3>The Draye Redfern Podcast</h3><p>Draft: swap for a real project</p></article>
+      <article class="work ph" style="background:linear-gradient(160deg,#2f2412,#c28a0a)"><span style="font-size:12px;opacity:.7">Book</span><h3>Bestseller launch strategy</h3><p>Draft: swap for a real project</p></article>
+      <article class="work ph" style="background:linear-gradient(160deg,#1c2d1c,#2fae5a)"><span style="font-size:12px;opacity:.7">Event</span><h3>Leadership Event live</h3><p>Draft: swap for a real project</p></article>
+      <article class="work ph" style="background:linear-gradient(160deg,#331a1f,#e0475b)"><span style="font-size:12px;opacity:.7">Program</span><h3>Fractional CMO in action</h3><p>Draft: swap for a real project</p></article>
+    </div>
+  </div>
+</section>
+<section style="position:relative;min-height:914px;display:grid;place-items:center;text-align:center;overflow:hidden;background:#1e1e1e">
+  <div style="position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 50%,rgba(61,92,255,.28),transparent 70%)"></div>
+  <div style="position:absolute;inset:0;opacity:.22;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at center,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(circle at center,#000 20%,transparent 70%)"></div>
+  <div style="position:relative;max-width:856px;padding:0 16px">
+    <h2 class="reveal" style="font-size:clamp(44px,6vw,80px);margin-bottom:28px">The High-Velocity AI Innovator</h2>
+    <p class="reveal" style="font-size:16px;line-height:1.5;opacity:.75;margin-bottom:30px">We build hyper-efficient, AI-powered business ecosystems, fusing next-gen marketing, automation, and operations to help you dominate your industry.</p>
+    <a class="btn" href="#contact">Work with Draye</a>
+  </div>
+</section>
+<style>
+.stack{position:relative;height:426px;perspective:1200px}
+.stack .lay{position:absolute;border-radius:16px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.stack .l3{left:4%;right:8%;top:74px;bottom:0;background:#d9d9d9}
+.stack .l2{left:2%;right:4%;top:31px;bottom:10px;background:#e6e6e6}
+.stack .l1{inset:0 0 27px 0;background:#f2f2f2;padding:34px 32px;display:flex;flex-direction:column;justify-content:space-between;color:#111;box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.stack:hover .l1{transform:translateY(-12px) rotateX(4deg)}
+.stack:hover .l2{transform:translateY(-4px)}
+.stack h3{font-size:30px;letter-spacing:-.03em}
+.stack p{font-size:15px;line-height:1.5;color:#444}
+.tag{display:inline-block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:20px;background:#000;color:#fff;align-self:flex-start}
+</style>
+<section id="programs" style="background:var(--paper);color:var(--ink);padding:92px 0 80px">
+  <div class="wrap">
+    <h2 class="h2" style="text-align:center;font-size:clamp(32px,4vw,48px);margin-bottom:46px;color:#000;mix-blend-mode:normal"><span style="color:inherit">My Companies and Programs</span></h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:54px">
+      <div class="stack"><div class="lay l3"></div><div class="lay l2"></div><div class="lay l1"><span class="tag">Fractional CMO</span><div><h3>C-suite power, without the C-suite cost</h3><p style="margin-top:14px">Fractional CMO lets you have all the power and expertise of the C-suite executive, without the hefty price tag for a CMO's salary, bonuses, and benefits.</p></div><span style="font-weight:500">Learn more →</span></div></div>
+      <div class="stack"><div class="lay l3"></div><div class="lay l2"></div><div class="lay l1"><span class="tag">Done With You</span><div><h3>Your marketing partner on call</h3><p style="margin-top:14px">For businesses who just need some extra help, lean on us as a full service done-with-you marketing agency, strategy partner, or marketing coach to keep your business on track and thriving, while managing expenses.</p></div><span style="font-weight:500">Learn more →</span></div></div>
+      <div class="stack"><div class="lay l3"></div><div class="lay l2"></div><div class="lay l1"><span class="tag">Mentorship</span><div><h3>Scale with confidence</h3><p style="margin-top:14px">A high-level mentorship and strategy program for entrepreneurs who want to simplify operations, install smarter systems, and scale with confidence, all while enjoying their business more.</p></div><span style="font-weight:500">Learn more →</span></div></div>
+    </div>
+    <div style="text-align:center;margin-top:54px"><a class="btn dark" href="#contact">Work with Draye</a></div>
+    <p style="text-align:center;margin-top:14px;font-size:12px;color:var(--muted)">Card titles are drafts. Your Figma cards had descriptions only.</p>
+  </div>
+</section>
+<style>
+.pillars{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,659px);gap:64px;align-items:center}
+.pillar{display:block;font-size:clamp(44px,6vw,92px);font-weight:500;letter-spacing:-.05em;line-height:1;color:rgba(0,0,0,.14);cursor:pointer;transition:color .35s,transform .35s;background:none;border:0;font-family:inherit;text-align:left;padding:2px 0}
+.pillar:hover,.pillar.on{color:#000;transform:translateX(10px)}
+.pdesc{font-size:16px;line-height:1.5;color:#333;max-width:44ch;margin-top:24px;min-height:4.5em}
+@media (max-width:900px){.pillars{grid-template-columns:1fr}}
+</style>
+<section style="background:linear-gradient(100deg,#f1efea 0%,#f1efea 35%,var(--cool) 100%);color:#000;padding:115px 0">
+  <div class="wrap pillars">
+    <div>
+      <span class="eyebrow">Pillars of Growth</span>
+      <div style="margin-top:22px" id="pillars">
+        <button class="pillar on" data-d="Everything starts in your head. We rebuild the beliefs that cap your growth before we touch a single system.">Mindset</button>
+        <button class="pillar" data-d="Speed with intention. A clear, repeatable way of working that lets your team move fast without breaking things.">Approach</button>
+        <button class="pillar" data-d="A plan built on data and AI insight, so every dollar and hour goes where it moves the needle most.">Strategy</button>
+        <button class="pillar" data-d="Offers, operations and automation designed to grow revenue without growing overhead.">Business</button>
+        <button class="pillar" data-d="Lead from the front. Build the culture and the leaders who carry the vision when you're not in the room.">Leadership</button>
+      </div>
+      <p class="pdesc" id="pdesc">Everything starts in your head. We rebuild the beliefs that cap your growth before we touch a single system.</p>
+    </div>
+    <div class="ph" data-label="Pillar image" style="aspect-ratio:1;border-radius:18px;background:linear-gradient(150deg,#fff,#dfe5ff 50%,#9fb0ff)"></div>
+  </div>
+  <p class="wrap" style="font-size:12px;color:#666;margin-top:24px">"Pillars of Growth" and the descriptions are drafts. Your Figma label read "PILLARS OF ########".</p>
+</section>
+<style>
+.tcard{display:flex;flex-direction:column;gap:10px;cursor:pointer;opacity:.45;transition:opacity .3s;background:none;border:0;color:#fff;text-align:left;font-family:inherit}
+.tcard.on,.tcard:hover{opacity:1}
+.tcard .av{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#d58a4a,#6d3b1c);border:2px solid rgba(255,255,255,.6)}
+.tcard b{font-size:20px;font-weight:500}
+.tcard small{font-size:13px;line-height:1.35;opacity:.8}
+</style>
+<section id="testimonials" style="position:relative;overflow:hidden;background:#2a1a14 url(assets/testi-bg.jpg) left center/cover no-repeat;padding:clamp(100px,12vw,239px) 0">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,transparent 35%,rgba(0,0,0,.25) 60%,rgba(0,0,0,.35))"></div>
+  <div class="wrap" style="position:relative;display:grid;grid-template-columns:minmax(0,648px) minmax(0,852px)">
+    <div></div>
+    <div>
+      <blockquote id="quote" style="font-size:clamp(24px,2.6vw,36px);line-height:1.2;letter-spacing:-.02em;font-weight:500;transition:opacity .35s">“Draye, you’re one of us! Thank you for what you did for me with Power of Broke. I wish I knew you when I wasn’t on Shark Tank and needed some books to be sold. I appreciate you brother!”</blockquote>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,229px));gap:30px 56px;margin-top:clamp(50px,6vw,105px)" id="tcards">
+        <button class="tcard on" data-q="“Draye, you’re one of us! Thank you for what you did for me with Power of Broke. I wish I knew you when I wasn’t on Shark Tank and needed some books to be sold. I appreciate you brother!”"><span class="av" style="background:#fff url(assets/av-daymond.png) center/cover"></span><b>Daymond John</b><small>Host of ABC’s Hit TV Show “Shark Tank” &amp; Author of The NYT Bestselling Book “The Power of Broke”</small></button>
+        <button class="tcard" data-q="Quote from Dr. Benjamin Hardy goes here. Add the real testimonial before this goes live."><span class="av" style="background:#555 url(assets/av-hardy.png) center/cover"></span><b>Dr. Benjamin Hardy</b><small>Author of the bestselling book “Willpower Doesn’t Work”</small></button>
+        <button class="tcard" data-q="Quote from Alex Epstein goes here. Add the real testimonial before this goes live."><span class="av" style="background:#555 url(assets/av-epstein.png) center/cover"></span><b>Alex Epstein</b><small>Author of The New York Times Best Selling Book, “The Moral Case for Fossil Fuels” and Founder of the Center for Industrial Progress</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.split{display:grid;grid-template-columns:minmax(0,987px) minmax(0,416px);gap:clamp(32px,6vw,98px);align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}#testimonials .wrap{grid-template-columns:1fr!important}}
+.logos{display:flex;width:max-content;animation:marquee 26s linear infinite;gap:72px;align-items:center}
+.logos span{font-size:30px;font-weight:700;color:#111;white-space:nowrap;opacity:.85}
+</style>
+<section style="background:var(--paper);color:var(--ink);padding:160px 0 110px">
+  <div class="wrap">
+    <h2 class="h2" style="max-width:9ch;margin-bottom:38px">Frictionless AI Operations.</h2>
+    <div class="split">
+      <div class="ph" data-label="Operations image or demo video" style="height:461px;border-radius:16px;background:linear-gradient(135deg,#e9ecf7,#b9c6ff)"></div>
+      <div>
+        <p style="font-size:16px;line-height:1.55;color:#333;margin-bottom:24px"><b>Eliminate human error and operational drag.</b> We integrate machine learning and advanced AI automation into the DNA of your business, streamlining fulfillment, optimizing the C-suite, and allowing you to scale without adding overhead.</p>
+        <a class="btn dark" href="#about">Meet Draye</a>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,514px);gap:48px;margin-top:42px;align-items:start">
+      <div style="overflow:hidden">
+        <p style="font-size:20px;font-weight:500;margin-bottom:40px">Featured In:</p>
+        <div style="overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)">
+          <div class="logos"><img src="assets/logos.png" alt="Forbes, Inc., The Huffington Post, Aol., Psychology Today" style="height:64px;width:auto;display:block"><img src="assets/logos.png" alt="" style="height:64px;width:auto;display:block"></div>
+        </div>
+      </div>
+      <div style="height:284px;border-radius:16px;background:#000;color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:space-between">
+        <span class="eyebrow" style="color:#fff">Draye’s equal results</span>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div><div style="font-size:56px;font-weight:500;letter-spacing:-.04em">100%</div><div style="font-size:13px;opacity:.7">increase in cognitive performance</div></div>
+          <div><div style="font-size:56px;font-weight:500;letter-spacing:-.04em">1000s</div><div style="font-size:13px;opacity:.7">of businesses worldwide</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="events" style="background:linear-gradient(100deg,#f1efea 0%,#f1efea 30%,var(--cool) 100%);color:#000;padding:92px 0">
+  <div class="wrap" style="text-align:center">
+    <h2 class="h2" style="font-size:clamp(36px,4.5vw,64px)">Become unshakeable</h2>
+    <p style="max-width:893px;margin:26px auto 40px;font-size:17px;line-height:1.45;color:#333">With events, one-on-one coaching, and programs designed to power your growth, Draye’s foundational strategies are informed by over four and a half decades of extraordinary results.</p>
+    <div style="position:relative;height:683px;border-radius:18px;overflow:hidden;background:radial-gradient(80% 90% at 80% 20%,#1e2a7a,#000 70%);color:#fff;text-align:left;display:flex;align-items:flex-end;padding:clamp(24px,5vw,71px)">
+      <div style="position:absolute;right:5%;top:8%;text-align:right;line-height:.9"><div style="font-family:var(--display);font-weight:700;font-size:clamp(60px,9vw,150px);opacity:.12">LEADERSHIP</div><div style="font-family:var(--display);font-size:clamp(40px,6vw,96px);opacity:.12">EVENT 2027</div></div>
+      <div style="position:relative">
+        <span class="eyebrow" style="color:#fff">Live event · Dates to be announced</span>
+        <h3 style="font-size:clamp(40px,5vw,80px);max-width:12ch;margin:18px 0 32px">The Leadership Event</h3>
+        <a class="btn" href="#contact">Reserve your seat</a>
+      </div>
+    </div>
+    <p style="font-size:12px;color:#666;margin-top:14px">Event name, date and button are drafts. The Figma heading was "lorem ipsum".</p>
+  </div>
+</section>
+<section style="background:#000;padding:150px 0 140px">
+  <div class="wrap">
+    <h2 class="h2" style="max-width:10ch;margin-bottom:38px">Expert guidance for your path</h2>
+    <div class="split">
+      <div class="ph" data-label="Coaching image" style="height:461px;border-radius:16px;background:linear-gradient(135deg,#1a1a1a,#2f3a7a)"></div>
+      <div>
+        <p style="font-size:16px;line-height:1.55;opacity:.8;margin-bottom:24px">One-on-one coaching for founders and leaders who want a clear plan and someone in their corner. Draye works with you on your mindset, your strategy and your systems, so you can grow faster with less guesswork.</p>
+        <a class="btn" href="#contact">Meet Draye</a>
+        <p style="font-size:12px;opacity:.5;margin-top:16px">Draft copy. In Figma this section repeated the Frictionless text.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.ep{display:grid;grid-template-columns:115px 1fr auto;gap:28px;align-items:center;padding:12px 0 25px;border-bottom:1px solid #e3e3e3;transition:background .3s}
+.ep:hover{background:#fafafa}
+.ep .cv{width:115px;height:115px;border-radius:10px;background:linear-gradient(135deg,#dfe5ff,#7b8cff)}
+.ep small{font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.ep h4{font-size:17px;font-weight:500;margin-top:10px;line-height:1.3}
+.listen{font-size:13px;display:flex;gap:8px;align-items:center}
+.pod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,708px);gap:60px;background:#fff;border-radius:18px;padding:clamp(24px,5vw,77px) clamp(20px,3vw,42px);box-shadow:0 30px 60px rgba(0,0,0,.06)}
+@media (max-width:900px){.pod{grid-template-columns:1fr}}
+</style>
+<section style="background:var(--soft);color:var(--ink);padding:103px 0">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:28px;gap:16px;flex-wrap:wrap"><h2 style="font-size:clamp(30px,3.5vw,44px);letter-spacing:-.03em">The Draye Redfern Podcast</h2><a href="#" style="font-size:17px">Explore episodes ›</a></div>
+    <div class="pod" style="color:#111">
+      <div style="text-align:center;display:flex;flex-direction:column;align-items:center">
+        <div style="width:min(356px,100%);aspect-ratio:356/312;border-radius:14px;background:linear-gradient(135deg,#0b0f3d,#3d5cff);display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:34px;letter-spacing:.04em">DR PODCAST</div>
+        <small style="margin-top:28px;font-size:11px;letter-spacing:.08em;color:var(--muted)">LATEST EPISODE</small>
+        <h3 style="font-size:24px;letter-spacing:-.02em;margin-top:10px;max-width:16ch;line-height:1.15">Episode title goes here</h3>
+        <div style="width:min(415px,100%);margin-top:36px">
+          <div style="height:4px;border-radius:4px;background:#e6e6e6;overflow:hidden"><div style="width:32%;height:100%;background:#000"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:8px"><span>12:40</span><span>38:15</span></div>
+        </div>
+        <div style="display:flex;gap:30px;align-items:center;margin-top:24px;font-size:22px"><span>⟲</span><span style="width:56px;height:56px;border-radius:50%;background:#000;color:#fff;display:grid;place-items:center;font-size:18px">▶</span><span>⟳</span></div>
+      </div>
+      <div>
+        <div class="ep"><div class="cv"></div><div><small>EPISODE DATE</small><h4>Episode title goes here</h4></div><a class="listen" href="#">▶ Listen</a></div>
+        <div class="ep"><div class="cv" style="background:linear-gradient(135deg,#ffe3c9,#ff9a4d)"></div><div><small>EPISODE DATE</small><h4>Episode title goes here</h4></div><a class="listen" href="#">▶ Listen</a></div>
+        <div class="ep"><div class="cv" style="background:linear-gradient(135deg,#d9f5e4,#2fae5a)"></div><div><small>EPISODE DATE</small><h4>Episode title goes here</h4></div><a class="listen" href="#">▶ Listen</a></div>
+        <div class="ep"><div class="cv" style="background:linear-gradient(135deg,#f0d9ff,#7b4dff)"></div><div><small>EPISODE DATE</small><h4>Episode title goes here</h4></div><a class="listen" href="#">▶ Listen</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" style="position:relative;overflow:hidden;background:#e9e9e9;color:#000;padding:250px 0;text-align:center">
+  <div style="position:absolute;inset:-30%;background:radial-gradient(30% 30% at 30% 50%,rgba(61,92,255,.25),transparent 70%),radial-gradient(30% 30% at 70% 50%,rgba(123,77,255,.22),transparent 70%);animation:drift 16s ease-in-out infinite"></div>
+  <div style="position:relative">
+    <h2 style="font-size:clamp(36px,4.5vw,56px);max-width:16ch;margin:0 auto 34px">Business is moving at lightspeed. Don't get left behind.</h2>
+    <a class="btn dark" href="#">Work with Draye</a>
+  </div>
+</section>
+<footer style="background:#000;padding:90px 0 40px">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:2fr repeat(3,1fr);gap:40px">
+      <div><div style="font-size:15px;letter-spacing:.42em;font-weight:600">DRAYE&nbsp;REDFERN</div><p style="opacity:.6;font-size:14px;line-height:1.5;margin-top:18px;max-width:34ch">AI-powered growth for founders who want to scale at the speed of tomorrow.</p>
+        <form onsubmit="return false" style="display:flex;gap:8px;margin-top:26px;max-width:400px"><input type="email" placeholder="Your email" aria-label="Email" style="flex:1;min-width:0;height:48px;border-radius:24px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;padding:0 20px;font:inherit"><button class="btn" type="submit">Subscribe</button></form></div>
+      <div style="font-size:14px;line-height:2.2"><div style="opacity:.5;margin-bottom:6px">Explore</div><a href="#about">About</a><br><a href="#programs">Programs</a><br><a href="#events">Events</a><br><a href="#testimonials">Testimonials</a></div>
+      <div style="font-size:14px;line-height:2.2"><div style="opacity:.5;margin-bottom:6px">Services</div><a href="#programs">Fractional CMO</a><br><a href="#programs">Done With You</a><br><a href="#programs">Mentorship</a></div>
+      <div style="font-size:14px;line-height:2.2"><div style="opacity:.5;margin-bottom:6px">Follow</div><a href="#">Instagram</a><br><a href="#">LinkedIn</a><br><a href="#">YouTube</a><br><a href="#">Podcast</a></div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);margin-top:60px;padding-top:24px;display:flex;justify-content:space-between;font-size:12px;opacity:.5;flex-wrap:wrap;gap:12px"><span>© 2026 Draye Redfern. All rights reserved.</span><span>Privacy · Terms</span></div>
+  </div>
+</footer>
+<style>
+@media (max-width:900px){.navlinks{display:none!important}footer .wrap>div:first-child{grid-template-columns:1fr 1fr!important}#programs .stack{height:460px}}
+@media (max-width:600px){.ep{grid-template-columns:72px 1fr}.ep .cv{width:72px;height:72px}.ep .listen{grid-column:2}}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>
+document.documentElement.classList.add('js');
+document.querySelectorAll('section h2, .work, .stack, .split > *').forEach(function(e){e.classList.add('reveal')});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+var pd=document.getElementById('pdesc');
+document.querySelectorAll('.pillar').forEach(function(b){b.addEventListener('mouseenter',act);b.addEventListener('click',act);function act(){document.querySelectorAll('.pillar').forEach(function(o){o.classList.remove('on')});b.classList.add('on');pd.textContent=b.dataset.d}});
+var q=document.getElementById('quote');
+document.querySelectorAll('.tcard').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.tcard').forEach(function(o){o.classList.remove('on')});c.classList.add('on');q.style.opacity=0;setTimeout(function(){q.textContent=c.dataset.q;q.style.opacity=1},300)})});
+</script>
+</body>
+</html>
